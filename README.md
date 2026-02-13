@@ -51,6 +51,7 @@ Generates trajectories with varying quality by blending random actions with expe
    ```bash
    pip install panda-gym==2.0.2
    pip install gym==0.25.2
+   pip install opencv-python
    ```
 
 3. Install APReL following instructions at [APReL GitHub](https://github.com/Stanford-ILIAD/APReL).

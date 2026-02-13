@@ -357,7 +357,7 @@ def main():
 
     # Generate random trajectories
     num_random_trajectories = 10
-    random_traj_path = 'random_trajectories'
+    random_traj_path = 'random_trajectories/'
     generate_and_save_adaptive_trajectories(env, expert_trajectories, num_random_trajectories, random_traj_path)
     random_trajectories = prepare_demo_pool_aprel(env, random_traj_path)
 
